@@ -1,4 +1,4 @@
-# Minesweeper-Project-2025
+# minesweeper-sfml-cpp-project-2025
 
 A command-line C++ project created as a final project for COP3503C (Programming Fundamentals 2) at the University of Florida. This implementation of Minesweeper uses SFML for graphical rendering and supports interactive gameplay with dynamic board generation and win/loss detection.
 
